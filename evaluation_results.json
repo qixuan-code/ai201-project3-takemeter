@@ -1,0 +1,12 @@
+{
+  "baseline_accuracy": 0.5918,
+  "finetuned_accuracy": 0.5714,
+  "improvement": -0.0204,
+  "test_set_size": 49,
+  "label_map": {
+    "Social/Relational": 0,
+    "Substantive": 1,
+    "Dismissive/Hostile": 2
+  },
+  "model": "distilbert-base-uncased"
+}
